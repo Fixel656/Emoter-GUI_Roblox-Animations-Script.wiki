@@ -14,8 +14,17 @@ All data can be stored in:<br>
 - CustomAnims.json file in (Workspace folder of your executor)/EmoterData<br>
 - AdditionalAnims file in my Github repository
 
-  Each file in these folders (except for CustomAnims.json and AdditionalAnims files) made for each game and NECESSARILY need to have an GameId of a game in name of file you need (except for CustomAnims.json file, it was made for animations playable on ANY game an you need to made this file yourself) and formated as JSON.<br>
-<br>
+  Each file in these folders (except for CustomAnims.json and AdditionalAnims files) made for each game and NECESSARILY need to have an GameId of a game in name of file you need (except for CustomAnims.json file, it was made for animations playable on ANY game an you need to made this file yourself) and formated as JSON.<br><br>
+
+### File loading priority
+There are 4 files which are loading along with script. They are processing in this order:<br>
+ 1. AdditionalAnims file from Github (This file is loading animations i add for R15)
+ 2. CustomAnims.json file in your EmoterData folder
+ 3. SGA file from Github
+ 4. SGA file from your EmoterData/SpecificAnims folder<br>
+
+(Loading any of these files can be disabled in settings)<br>
+It means that all animations from your local SGA file will rewrite animations and their types with same ButtonName, same with EmoteWheelEmotes<br><br>
 
   There are 5 categories in file:
   - "CustomEmotes": Category with Animations you can play
@@ -157,25 +166,20 @@ or<br>
 <br>
 "7623259179" is a GameId you need<br>
 <br>
-Recently to make creating file easier i made an update for AIDD (AnimationId Detector), named SaveToEmoter. Now you can use it to add animations!<br>
+If you want to make files easier, i made an update for AIDD (AnimationId Detector), named SaveToEmoter. Now you can use it to add animations!<br>
 <br>
 <img width="513" height="492" alt="image" src="https://github.com/user-attachments/assets/86cbd749-60b6-4482-89db-24ad3dbdae89" /><br>
+<img width="491" height="295" alt="image" src="https://github.com/user-attachments/assets/09d69ef7-e375-488f-9f79-295de61ae368" />
+
 <br>
 To find out which part is responsible for what, you can just hover on it<br>
 <img width="174" height="70" alt="image" src="https://github.com/user-attachments/assets/eee2dd7d-e01f-4548-9232-c044cee52e83" /><br>
 <br>
 With this function you don't need to add files and animations through files. It creates file with Id and game's name automatically!<br>
-The only problem is the fact that it doesn't support CustomAnims.json file. You'll need to do everything for it manually.<br>
+The only problem is the fact that it doesn't support CustomAnims.json file. You'll need to do everything for it manually.<br><br>
+
 **Tip:** If you want to find and extract animations from character in some shop (for example), i could recommend you using [Dex++](https://github.com/AZYsGithub/DexPlusPlus), a powerful explorer script. With it you can find character you need and either type a path to it in AIDD GUI or just rename it to some special name so AIDD will be easier to find it. Just make sure not to brake the game while renaming 
 <br>
-### File loading priority
-There are 4 files which are loading along with script. They are processing in this order:<br>
- 1. AdditionalAnims file from Github (This file is loading animations i add for R15)
- 2. CustomAnims.json file in your EmoterData folder
- 3. SGA file from Github
- 4. SGA file from your EmoterData/SpecificAnims folder<br>
 
-(Loading of any of these files can be disabled in settings)<br>
-It means that all animations from your local SGA file will rewrite animations and their types with same ButtonName, same with EmoteWheelEmotes<br>
 ## Comunication
 After you make a file, you can always send it to [Discussions](https://github.com/Fixel656/Roblox-Emotes-GUI-Script-R6-R15/discussions/categories/your-sga-specific-game-animations) so i can add it to Github!
